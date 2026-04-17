@@ -1,0 +1,16 @@
+# Phase 1: 핵심 API 서버
+fastapi==0.136.0
+uvicorn[standard]==0.44.0
+python-multipart==0.0.26
+python-dotenv==1.2.2
+
+# Phase 2: OCR 서비스 (LangChain 1.x + Upstage OpenAI 호환 API)
+# 참고: langchain-upstage는 Python 3.14에서 tokenizers 빌드 불가 →
+#       Upstage의 OpenAI 호환 엔드포인트를 langchain-openai로 사용
+langchain==1.2.15
+langchain-core==1.2.31
+langchain-openai==1.1.14
+langsmith==0.7.32
+openai==2.32.0
+pillow==12.2.0
+pdf2image==1.17.0
